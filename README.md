@@ -159,4 +159,10 @@ If you try one of the open ones, an issue with the result would help everyone.
   the bulb software.
 - Jetpack Compose and AndroidX (Apache 2.0) are part of the app.
 
+## Licence
+
+Copyright © 2026 Akshad Sukhia. Aura is free software under the [GNU General Public License, version 3](LICENSE). You may use,
+change and share it. If you pass on a changed version, share its source code under the same licence. It comes without any
+warranty.
+
 Syska, Tuya, Smart Life, Google Home and SmartThings are names of their owners. This project isn't connected with them.
