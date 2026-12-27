@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Aura</string>
+    <string name="tile_name">Bulb</string>
+    <string name="widget_about">Switch the bulb and pick a light</string>
+    <string name="widget_switch">Switch the bulb on or off</string>
+    <string name="widget_tap">Tap to switch</string>
+    <string name="widget_bright">Bright</string>
+    <string name="widget_cosy">Cosy</string>
+    <string name="widget_night">Night</string>
+</resources>

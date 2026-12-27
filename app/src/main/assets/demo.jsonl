@@ -1,0 +1,26 @@
+{"hello":"aura-bulb","api":1,"id":"0051A1","version":"1.3.0","setup":false}
+{"options":{"name":"","wake":"last","flick":false,"fade":4}}
+{"effect":{"id":"fireside","name":"Fireside","group":"calm","motion":"flicker","step":1700,"shades":[[22,96,100],[30,88,90],[14,100,78]]}}
+{"effect":{"id":"candle","name":"Candle","group":"calm","motion":"flicker","step":2600,"shades":[[32,80,60],[28,88,50]]}}
+{"effect":{"id":"aurora","name":"Aurora","group":"calm","motion":"drift","step":6000,"shades":[[140,85,90],[172,80,85],[268,70,80],[155,90,70]]}}
+{"effect":{"id":"ocean","name":"Ocean","group":"calm","motion":"drift","step":5000,"shades":[[205,90,85],[188,75,95],[228,95,70]]}}
+{"effect":{"id":"sunset","name":"Sunset","group":"calm","motion":"drift","step":9000,"shades":[[28,90,100],[10,88,90],[335,70,85],[280,60,65]]}}
+{"effect":{"id":"forest","name":"Forest","group":"calm","motion":"drift","step":7000,"shades":[[115,75,70],[88,70,80],[150,80,60]]}}
+{"effect":{"id":"lava","name":"Lava lamp","group":"calm","motion":"drift","step":5000,"shades":[[4,100,95],[18,100,100],[345,95,80]]}}
+{"effect":{"id":"galaxy","name":"Galaxy","group":"calm","motion":"drift","step":8000,"shades":[[265,85,70],[225,95,60],[300,75,80],[245,90,45]]}}
+{"effect":{"id":"blossom","name":"Blossom","group":"calm","motion":"drift","step":7000,"shades":[[335,50,95],[320,35,90],[350,60,85]]}}
+{"effect":{"id":"winter","name":"Winter","group":"calm","motion":"drift","step":7000,"shades":[[200,35,90],[215,60,80],[190,20,95]]}}
+{"effect":{"id":"breathe","name":"Slow breathing","group":"calm","motion":"breathe","step":8000,"shades":[[190,60,80]]}}
+{"effect":{"id":"tv","name":"TV at home","group":"calm","motion":"screen","step":1400,"shades":[[215,30,80],[205,45,60],[35,30,75],[220,15,95]]}}
+{"effect":{"id":"rainbow","name":"Rainbow","group":"lively","motion":"drift","step":2600,"shades":[[0,100,100],[60,100,100],[120,100,100],[180,100,100],[240,100,100],[300,100,100]]}}
+{"effect":{"id":"party","name":"Party","group":"lively","motion":"jump","step":900,"shades":[[0,100,100],[300,100,100],[50,100,100],[185,100,100],[120,100,100],[265,100,100]]}}
+{"effect":{"id":"neon","name":"Neon city","group":"lively","motion":"jump","step":2600,"shades":[[310,100,100],[185,100,100],[275,100,95]]}}
+{"effect":{"id":"storm","name":"Thunderstorm","group":"lively","motion":"storm","step":6000,"shades":[[222,85,34],[235,80,24],[0,0,100]]}}
+{"effect":{"id":"fireworks","name":"Fireworks","group":"lively","motion":"burst","step":2400,"shades":[[240,90,14],[45,90,100],[350,90,100],[130,90,100],[200,80,100],[300,80,100]]}}
+{"effect":{"id":"heartbeat","name":"Heartbeat","group":"lively","motion":"pulse","step":1300,"shades":[[352,100,100]]}}
+{"effect":{"id":"diwali","name":"Diwali","group":"festive","motion":"flicker","step":1800,"shades":[[38,92,100],[28,100,90],[330,85,90],[45,85,100]]}}
+{"effect":{"id":"holi","name":"Holi","group":"festive","motion":"jump","step":1500,"shades":[[330,90,100],[50,95,100],[130,85,90],[200,90,100],[275,80,95]]}}
+{"effect":{"id":"christmas","name":"Christmas","group":"festive","motion":"jump","step":2500,"shades":[[0,100,95],[125,100,80],[42,85,95]]}}
+{"effect":{"id":"halloween","name":"Halloween","group":"festive","motion":"flicker","step":2400,"shades":[[24,100,95],[275,95,70],[20,100,80]]}}
+{"effect":{"id":"romance","name":"Romance","group":"festive","motion":"breathe","step":6000,"shades":[[345,90,80],[330,75,70]]}}
+{"on":true,"mode":"white","level":80,"warmth":0,"hue":30,"sat":100,"val":100,"scene":"fireside","speed":50,"day":false}

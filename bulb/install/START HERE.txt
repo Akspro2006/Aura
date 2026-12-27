@@ -1,0 +1,59 @@
+PUT AURA'S SOFTWARE ON THE BULB
+
+Take a photo of this page first: this PC can't show it while it restarts.
+
+BEFORE YOU START
+  - Save your work in Windows. The PC restarts.
+  - The PC's built-in Wi-Fi is used. Unplug USB Wi-Fi adapters.
+  - Plug in the PC's charger.
+  - Put the bulb in a lamp close to the PC, with a switch you can reach.
+  - Have your phone with Aura ready, and know your home Wi-Fi password.
+
+A. START LINUX
+  If Ubuntu is already installed on this PC:
+  1. Restart the PC, start Ubuntu and log in.
+  2. Plug this stick in and open it once in Files, so that Ubuntu can use it.
+  3. Press Ctrl + Alt + T. Type this, press Enter and give your Linux password (nothing shows while you type):
+
+         sudo bash /media/*/*/aura/start.sh
+
+  If not, and this stick is an Ubuntu live stick:
+  1. In Windows: Settings > System > Recovery > Advanced startup > Restart now > Use a device > the USB stick.
+  2. Choose "Try or Install Ubuntu". If the screen stays black, start over and choose "Ubuntu (safe graphics)".
+  3. Close the Welcome window, or choose "Try Ubuntu". NEVER choose "Install Ubuntu": that could erase Windows.
+  4. Press Ctrl + Alt + T. Type this and press Enter:
+
+         sudo bash /cdrom/aura/start.sh
+
+  The PC has no internet while the installer runs. Its Wi-Fi comes back when the installer ends.
+
+B. FOLLOW THE INSTALLER
+  STEP 1: on your phone, open Wi-Fi and join "vtrust-flash". It has no password.
+          If the phone says there is no internet, choose to stay connected.
+  STEP 2: switch the bulb off and on 3 times, about a second each, until it blinks quickly.
+          Then press Enter and wait, up to 2 and a half minutes.
+          This only checks the bulb. Its own software stays in it.
+  STEP 3: this only comes if the bulb accepts. A copy of its own software is saved first. Then type one word:
+          yes    installs Aura. It can't be undone wirelessly, and if it fails
+                 the bulb could stop working for good.
+          back   keeps the bulb's own software.
+          After "yes", don't touch the bulb's switch or the PC until it says DONE.
+
+C. IF IT SAYS DONE
+  1. On your phone, leave "vtrust-flash". Open Aura > Setup > Set up a new Aura bulb > Connect to the bulb.
+     Android shows a Wi-Fi called "Aura bulb" and four letters or numbers. Pick it.
+  2. Choose your home Wi-Fi (2.4 GHz) and type its password.
+  3. Aura may ask which colour the bulb shows. Tap what you see.
+
+IF SOMETHING ELSE HAPPENS
+  - "refuses a wireless install" or "different chip": this bulb can't take Aura this way.
+    Nothing in it was changed. Add it to Smart Life again.
+  - "The bulb didn't answer": move the bulb closer, make it blink quickly again and press Enter.
+    Or type  stop  and add the bulb to Smart Life again.
+  - "Another program on this PC is using a network port": nothing was changed. Close that program and start again.
+  - The PC's Wi-Fi couldn't start its network: nothing was changed.
+  - It stopped after you typed "yes" but before DONE: leave the bulb switched on.
+    Follow what the screen says, or run the same command again and type "yes" again.
+
+Results and the copy of the bulb's own software are saved in  aura/backup  on this stick. Keep that folder, but
+don't share it: the copy can contain your Wi-Fi password.

@@ -1,0 +1,23 @@
+<resources>
+    <color name="room">#0C0D11</color>
+    <color name="raised">#2A2D37</color>
+    <color name="ink">#F2F0EA</color>
+    <color name="soft">#A9ABB6</color>
+    <color name="lit">#FFC98A</color>
+    <style name="Theme.Aura" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/room</item>
+        <item name="android:colorAccent">@color/lit</item>
+    </style>
+    <style name="WidgetButton">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">48dp</item>
+        <item name="android:layout_marginStart">6dp</item>
+        <item name="android:background">@drawable/widget_button</item>
+        <item name="android:gravity">center</item>
+        <item name="android:maxLines">1</item>
+        <item name="android:paddingStart">12dp</item>
+        <item name="android:paddingEnd">12dp</item>
+        <item name="android:textColor">@color/ink</item>
+        <item name="android:textSize">14sp</item>
+    </style>
+</resources>

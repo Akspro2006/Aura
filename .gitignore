@@ -1,0 +1,17 @@
+# Built
+.gradle/
+.kotlin/
+build/
+node_modules/
+.wrangler/
+.pio/
+__pycache__/
+*.apk
+
+# Only on this computer
+local.properties
+.idea/
+*.iml
+private/
+relay/setup-code.txt
+relay/wrangler.*.jsonc
