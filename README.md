@@ -1,10 +1,10 @@
 <p align="center"><img src="docs/images/banner.jpg" alt="Aura: your colour bulb, without the company behind it. Three phones show the home screen in purple, the Aurora effect and the schedule."></p>
 
 <p align="center">
-  <img alt="Android 8 or newer" src="https://img.shields.io/badge/Android-8%2B-3DDC84?logo=android&logoColor=white">
-  <img alt="Kotlin and Jetpack Compose" src="https://img.shields.io/badge/Kotlin-Jetpack%20Compose-7F52FF?logo=kotlin&logoColor=white">
-  <img alt="Bulb software for the ESP8266" src="https://img.shields.io/badge/Bulb-ESP8266-E7352C?logo=espressif&logoColor=white">
-  <img alt="Relay on Cloudflare Workers" src="https://img.shields.io/badge/Relay-Cloudflare%20Workers-F38020?logo=cloudflare&logoColor=white">
+  <img alt="Android 8 or newer" src="docs/images/badge-android.svg">
+  <img alt="Kotlin and Jetpack Compose" src="docs/images/badge-kotlin.svg">
+  <img alt="Bulb software for the ESP8266" src="docs/images/badge-esp8266.svg">
+  <img alt="Relay on Cloudflare Workers" src="docs/images/badge-relay.svg">
 </p>
 
 <p align="center">
